@@ -1,0 +1,78 @@
+<html>
+  <head>
+    <title> Practico 2 CSS - Posicionamiento </title>
+<style>
+ div {
+    text-align: center;
+    border: 3px solid black;
+ }
+
+.divuno {
+    position: static;
+    width: 12%;
+    height: 9%;
+    top: 40%;
+    left: 50%;
+    background-color: rgb(235, 7, 7);
+}   
+
+.divdos {
+    position: relative;
+    width: 12%;
+    height: 9%;
+    top: 3%;
+    left: 20%;
+    background-color: rgba(18, 211, 98, 0.897);
+}
+
+.divtres {
+    position: absolute;
+    width: 12%;
+    height: 9%;
+    top: 37%;
+    left: 15%;
+    background-color: rgba(30, 138, 201, 0.781);   
+}
+
+.divcuatro {
+    position: fixed;
+    width: 12%;
+    height: 9%;
+    top: 21%;
+    left: 5%;    
+    background-color: rgba(116, 22, 204, 0.836);   
+}
+
+.divcinco {
+    position: sticky;
+    width: 12%;
+    height: 9%;
+    top: 20%;
+    left: 12%; 
+    background-color: rgb(255, 251, 0);    
+}
+</style>
+  </head>
+<body> 
+        <h1 style="font-family: Verdana; background-color: greenyellow; border: 2px solid black;"> Ejemplo de posicionamiento: </h1>
+    <div class="divuno">
+        <b>Static </b>
+     </div>
+
+     <div class="divdos">
+        <b> Relative </b>
+     </div>
+
+     <div class="divtres">
+        <b> Absoulte </b>
+    </div>
+    
+    <div class="divcuatro"> 
+        <b> Fixed </b>             
+    </div>
+
+    <div class="divcinco">
+        <b> Sticky </b>
+    </div>
+  </body>
+</html>
